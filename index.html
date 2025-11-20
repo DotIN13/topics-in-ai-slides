@@ -1,40 +1,457 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-		<title>reveal.js</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Steep Cost of Capture - AAAI Presentation</title>
 
-		<link rel="stylesheet" href="dist/reset.css">
-		<link rel="stylesheet" href="dist/reveal.css">
-		<link rel="stylesheet" href="dist/theme/black.css">
+  <link rel="stylesheet" href="dist/reset.css">
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/serif.css">
 
-		<!-- Theme used for syntax highlighted code -->
-		<link rel="stylesheet" href="plugin/highlight/monokai.css">
-	</head>
-	<body>
-		<div class="reveal">
-			<div class="slides">
-				<section>Slide 1</section>
-				<section>Slide 2</section>
-			</div>
-		</div>
+  <!-- Theme used for syntax highlighted code -->
+  <link rel="stylesheet" href="plugin/highlight/zenburn.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 
-		<script src="dist/reveal.js"></script>
-		<script src="plugin/notes/notes.js"></script>
-		<script src="plugin/markdown/markdown.js"></script>
-		<script src="plugin/highlight/highlight.js"></script>
-		<script>
-			// More info about initialization & config:
-			// - https://revealjs.com/initialization/
-			// - https://revealjs.com/config/
-			Reveal.initialize({
-				hash: true,
+  <style>
+    /* Custom Academic Overrides */
+    .reveal {
+      font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, FreeSerif, serif;
+    }
 
-				// Learn about plugins: https://revealjs.com/plugins/
-				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
-			});
-		</script>
-	</body>
+    .reveal {
+      --r-main-font-size: 32px;
+      --r-main-color: #222;
+      background: #fdfdfd;
+    }
+
+    .reveal h1,
+    .reveal h2,
+    .reveal h3,
+    .reveal h4 {
+      text-transform: none;
+      font-weight: 600;
+    }
+
+    .reveal .slides section {
+      text-align: left;
+    }
+
+    /* Subtitle Styling for Regime Analogies */
+    .regime-subtitle {
+      color: #8b0000;
+      font-style: italic;
+      font-weight: normal;
+      font-size: 0.6em;
+      margin-top: -10px;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    /* Layout Utilities */
+    .split-container {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+
+    .split-col {
+      flex: 1;
+    }
+
+    /* Citation Style */
+    .citation {
+      font-size: 0.5em !important;
+      color: #666;
+      font-style: italic;
+      margin-top: 20px !important;
+    }
+
+    /* Box Styling */
+    .concept-box {
+      border: 1px solid #333;
+      background: #f9f9f9;
+      padding: 20px;
+      margin-top: 20px;
+      box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Image Styling */
+    .img-shadow {
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      border-radius: 4px;
+    }
+
+    /* Quote Styling */
+    blockquote {
+      width: 90% !important;
+      background: #f0f0f0;
+      padding: 20px !important;
+      border-left: 5px solid #8b0000;
+      font-style: italic;
+    }
+
+    /* Table Styling */
+    .reveal table {
+      font-size: 0.6em;
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .reveal th {
+      border-bottom: 2px solid #333;
+      text-align: left;
+      padding: 10px;
+    }
+
+    .reveal td {
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    /* Progress Bar Color */
+    .reveal .progress span {
+      background-color: #8b0000;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <section>
+        <div style="margin-top: 10%;">
+          <h3>The Steep Cost of Capture</h3>
+          <h5 style="color: #555;">Authoritarian State Building in AI</h5>
+          <hr style="border-color: #8b0000; width: 50px; margin: 30px 0;">
+          <p style="font-size: 0.8em;">
+            <strong>Presented at TIAI</strong><br>
+            Meredith Whittaker, New York University<br>
+            November 2025
+          </p>
+        </div>
+
+        <aside class="notes">
+          HOOK: We are often told that the last decade of AI was a period of scientific enlightenment. I am here to argue that it was, in fact, a coup.
+          THESIS: We are witnessing the installation of an authoritarian regime of technology. This regime was not elected by scientific consensus; it seized power through the monopolization of critical infrastructure.
+        </aside>
+      </section>
+
+      <section>
+        <h3>Presentation Outline</h3>
+        <ol style="font-size: 0.9em; line-height: 2em;">
+          <li><strong>AI as the Product of Capital</strong> <span style="color:#8b0000; font-size:0.8em;">(The Installation of the Regime)</span></li>
+          <li><strong>The Surrender of Academia</strong> <span style="color:#8b0000; font-size:0.8em;">(The Annexation)</span></li>
+          <li><strong>Big Tech Takes Control</strong> <span style="color:#8b0000; font-size:0.8em;">(Regime Violence)</span></li>
+          <li><strong>Pathways for Structural Change</strong> <span style="color:#8b0000; font-size:0.8em;">(The Counter-Revolution)</span></li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>AI as the Product of Capital</h3>
+        <span class="regime-subtitle">The Installation of the Regime</span>
+
+        <div class="split-container">
+          <div class="split-col">
+            <h4>The AlexNet Moment (2012)</h4>
+            <ul>
+              <li><strong>Industry Narrative:</strong> <br></li>
+              <li><em>"Scientific Breakthrough"</em></li>
+              <li><strong>Reality:</strong></li>
+              <li>Algorithms were decades old.</li>
+              <li>The new variable was <strong>Capital</strong> (Compute + Data).</li>
+            </ul>
+          </div>
+          <div class="split-col">
+            <img src="/images/AlexNet.png" class="img-shadow" alt="AlexNet Architecture" style="max-height: 400px;">
+            <p class="citation">Figure: AlexNet Model Architecture</p>
+          </div>
+        </div>
+        <aside class="notes">
+          Consider AlexNet. History calls it a breakthrough. But the math was old. The only new variable was capital. It was the weaponization of massive, concentrated data and compute power that allowed a handful of corporations to seize control of the field.
+        </aside>
+      </section>
+
+      <section>
+        <h3>AI as the Product of Capital</h3>
+        <span class="regime-subtitle">The Centralization of Inquiry</span>
+
+        <div class="concept-box">
+          <h5 style="text-align: center; margin-bottom: 1.2em;">Barriers to State-of-the-art Research</h5>
+          <div style="display: flex; justify-content: space-around; text-align: center;">
+            <div>
+              <i class="fas fa-server fa-2x"></i><br>Proprietary Compute
+            </div>
+            <div>
+              <i class="fas fa-database fa-2x"></i><br>Closed Data
+            </div>
+            <div>
+              <i class="fas fa-money-bill-wave fa-2x"></i><br>Capital Intensity
+            </div>
+          </div>
+        </div>
+        <p class="citation" style="text-align: center;">Result: A "Pay-to-Play" Research Ecosystem</p>
+
+        <aside class="notes">
+          This effectively privatized the means of knowledge production. Scientific inquiry is no longer free; it is now a "pay-to-play" system where only those who pay tribute to the data centers of Google, Amazon, and Microsoft are allowed to participate.
+        </aside>
+      </section>
+
+      <section>
+        <h3>The Surrender of Academia</h3>
+        <span class="regime-subtitle">The Annexation of the Universities</span>
+
+        <blockquote>
+          "I simply couldn’t continue working solely in academia... I didn’t have money to create processing power."
+        </blockquote>
+        <p style="text-align: right; font-weight: bold;">— Maja Pantic, Imperial College / Samsung</p>
+
+        <aside class="notes">
+          Once the regime controlled the infrastructure, it moved to annex the University. Maja Pantic didn't join Samsung because she wanted to align her research; she joined because she had no choice.
+        </aside>
+      </section>
+
+      <section>
+        <h3>Voluntary Submission</h3>
+        <span class="regime-subtitle">Case Study: Stanford CRFM</span>
+
+        <div class="split-container">
+          <div class="split-col" style="flex: 1.5">
+            <p>Rebranding <strong>Large Language Models</strong> (Commercial Product) as <strong>Foundation Models</strong> (Scientific Standard).</p>
+            <ul>
+              <li>Legitimizes flawed commercial products.</li>
+              <li>Consecrates corporate tech as the "foundation" of knowledge.</li>
+            </ul>
+          </div>
+
+          <div class="split-col" style="flex: 1">
+            <img src="/images/crfm.png" class="img-shadow" alt="Stanford University" style="opacity: 0.8;">
+          </div>
+        </div>
+
+        <aside class="notes">
+          Finally, Voluntary Submission. When Stanford rebranded corporate LLMs as "Foundation Models," they performed a service for the regime. This is the university acting not as a critic, but as the clergy for the new regime.
+        </aside>
+      </section>
+
+      <section>
+        <h3>Involuntary Submission</h3>
+        <span class="regime-subtitle">Case study: National AI Research Resource (NAIRR)</span>
+
+        <div style="border: 2px dashed gray; padding: 20px; text-align: center; margin-bottom: 1em;">
+          Promise: Public Funding &rarr; Public Infrastructure?
+        </div>
+
+        <div style="border: 2px solid #8b0000; padding: 20px; text-align: center;">
+          <strong>The Reality: Indirect Subsidies</strong><br><br>
+          Tax Money &rarr; Big Tech Cloud Services<br>
+          Expertise &rarr; Consolidate Big Tech Proprietary Stacks
+        </div>
+
+        <p style="font-size: 0.8em;">Since the proprietary stack is owned by industry, public funding inevitably acts as a subsidy for incumbents.</p>
+
+        <aside class="notes">
+          The regime is so powerful it has captured the state. The NAIRR promised democratization. But since Big Tech owns the stack, this "public" resource is actually a massive government subsidy—a tribute payment—transferring public tax dollars directly into the cloud coffers of the regime.
+        </aside>
+      </section>
+
+
+      <section>
+        <h3>Big Tech Takes Control</h3>
+        <span class="regime-subtitle">Regime Violence</span>
+
+        <div class="split-container">
+          <div class="split-col">
+            <img src="/images/star_wars.jpg" class="img-shadow" alt="Cold War Research">
+            <p class="citation">Cold War Arms Race: Strategic Defense Initiative</p>
+          </div>
+          <div class="split-col">
+            <p><strong>Historical Parallel:</strong></p>
+            <p>General Eisenhower (1946): Aimed to steer science toward "military assets."</p>
+            <p style="color: #8b0000;"><strong>Mechanism:</strong> Marginalize those who refuse to steer.</p>
+          </div>
+        </div>
+
+        <aside class="notes">
+          Authoritarian regimes are never content with passive submission; they actively police dissent. This mirrors the US Military's control over science during the Cold War.
+        </aside>
+      </section>
+
+      <section>
+        <h3>In the name of AGI</h3>
+        <span class="regime-subtitle">The Purges & Information Control</span>
+
+        <div style="display: flex; gap: 30px; font-size: 0.7em;">
+
+          <!-- Left Col: Historical Context -->
+          <div style="flex: 1; border-right: 2px solid #eee; padding-right: 20px;">
+            <h5 style="color: #666; text-transform: uppercase; letter-spacing: 1px;">Historical Precedents</h5>
+
+            <div class="fragment fade-in">
+              <p><strong><i class="fas fa-history"></i> 1980s: Aldric Saucier</strong><br>
+                Exposed waste/fraud in SDI ("Star Wars").<br>
+                <span style="color:#8b0000; font-weight:bold;">Result: Terminated.</span>
+              </p>
+            </div>
+
+            <div class="fragment fade-in">
+              <p><strong><i class="fas fa-history"></i> 1980s: Hugh DeWitt</strong><br>
+                Physicist questioning the arms race.<br>
+                <span style="color:#8b0000; font-weight:bold;">Result: Marginalized.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Col: Modern Examples -->
+          <div style="flex: 1; padding-left: 20px;">
+            <h5 style="color: #666; text-transform: uppercase; letter-spacing: 1px;">Modern Suppression</h5>
+
+            <!-- Facebook Example -->
+            <div class="fragment fade-in">
+              <p><strong><i class="fab fa-facebook"></i> 2021: NYU Researchers</strong><br>
+                Studied political ad transparency (Jan 6th).<br>
+                <span style="color:#8b0000; font-weight:bold;">Result: Data Access Revoked.</span>
+              </p>
+            </div>
+
+            <!-- Amazon Example -->
+            <div class="fragment fade-in">
+              <p><strong><i class="fab fa-amazon"></i> 2020: Concerned Employees</strong><br>
+                Raised concerns over racial bias and climate harms.<br>
+                <span style="color:#8b0000; font-weight:bold;">Result: Specious Attacks.</span>
+              </p>
+            </div>
+
+            <!-- Google Example -->
+            <div class="fragment fade-in">
+              <p><strong><i class="fab fa-google"></i> 2020: Timnit Gebru</strong><br>
+                Critiqued bias in Large Language Models.<br>
+                <span style="color:#8b0000; font-weight:bold;">Result: Fired for Dissent.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="notes">
+          The pattern is systemic.
+          1. Facebook silenced NYU researchers looking into political violence.
+          2. Amazon retaliated against employees organizing on climate and researchers exposing bias.
+          3. Google fired Timnit Gebru for refusing to bury legitimate scientific criticism.
+          This confirms the thesis: In this regime, protection is reserved only for those who validate the narrative.
+        </aside>
+      </section>
+
+      <section>
+        <h3>Pathways for Structural Change</h3>
+        <span class="regime-subtitle">The Counter-Revolution & Class Struggle</span>
+
+
+        <p><strong>We propose:</strong></p>
+        <ol>
+          <li><strong>Labor Organization:</strong> Solidarity between tech & academic workers.</li>
+          <li><strong>Infrastructure Decoupling:</strong> Build public infrastructure independent of the surveillance business model.</li>
+        </ol>
+
+        <div class="fragment concept-box" style="background-color: #333; color: #fff; margin-top: 40px;">
+          "The question is not how to make AI 'fairer.' The question is who owns the machines."
+        </div>
+
+        <aside class="notes">
+          We cannot regulate this regime using its own tools. We must stop viewing AI as a debate about "intelligence" and start viewing it as a labor struggle. Until we answer who owns the machines, we are subjects of a digital king.
+        </aside>
+      </section>
+
+      <!-- NEW SECTION: REGIME COMPARISON -->
+      <section>
+        <h3>Comparative Politics for AI</h3>
+        <span class="regime-subtitle">Systemic Analysis</span>
+
+        <table>
+          <thead>
+            <tr style="background-color: #f0f0f0;">
+              <th style="width: 25%;">Attribute</th>
+              <th style="color: #8b0000; width: 25%;">The AI Regime</th>
+              <th style="width: 25%;">Authoritarian State</th>
+              <th style="color: #2e7d32; width: 25%;">Democratic Ideal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Source of Power</strong></td>
+              <td>Concentrated Capital<br><em>(Data + Compute)</em></td>
+              <td>Concentrated Force<br><em>(Military + Police)</em></td>
+              <td>Distributed Power<br><em>(Civic Participation)</em></td>
+            </tr>
+            <tr>
+              <td><strong>Accountability</strong></td>
+              <td>Shareholders<br><em>(Profit Motive)</em></td>
+              <td>The Party/Leader<br><em>(Regime Survival)</em></td>
+              <td>The Public<br><em>(Checks & Balances)</em></td>
+            </tr>
+            <tr>
+              <td><strong>Treatment of Dissent</strong></td>
+              <td><strong>Epistemic Closure</strong><br><em>(Firing, De-platforming)</em></td>
+              <td><strong>Purges</strong><br><em>(Imprisonment, Exile)</em></td>
+              <td><strong>Protection</strong><br><em>(Academic Freedom)</em></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <aside class="notes">
+          If we map the characteristics of the current AI ecosystem, it aligns disturbingly well with authoritarian structures. Power is concentrated in the hands of the few, accountability is internal to the regime, and dissent is managed or silenced. This structure is antithetical to democratic ideals.
+        </aside>
+      </section>
+
+      <!-- NEW SECTION: QUESTIONS FOR THOUGHT -->
+      <section>
+        <h3>Questions & Food for Thoughts</h3>
+        <span class="regime-subtitle">Provocations for the Field</span>
+
+        <div style="margin-left: 5%; margin-top: 30px; margin-right: 30px;">
+          <p class="fade-up">
+            <i class="fas fa-question-circle" style="color: #8b0000; margin-right: 10px;"></i>
+            Can we truly have "Independent AI" when the infrastructure itself is captured?
+          </p>
+          <p class="fade-up">
+            <i class="fas fa-question-circle" style="color: #8b0000; margin-right: 10px;"></i>
+            How do we govern knowledge systems that we are technologically dependent upon?
+          </p>
+          <p class="fade-up">
+            <i class="fas fa-question-circle" style="color: #8b0000; margin-right: 10px;"></i>
+            How is our AI systems being defined by industry standards? How do we jump out of the box?
+          </p>
+        </div>
+
+        <aside class="notes">
+          I want to leave you with these provocations. We often ask if a model is fair, but we rarely ask if the infrastructure itself is democratic. If we cannot answer these questions, our field remains in peril.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="dist/reveal.js"></script>
+  <script src="plugin/notes/notes.js"></script>
+  <script src="plugin/markdown/markdown.js"></script>
+  <script src="plugin/highlight/highlight.js"></script>
+  <script>
+    // Initialize Reveal
+    Reveal.initialize({
+      width: 960,
+      height: 700,
+      hash: true,
+      center: true,
+      transition: 'fade',
+      slideNumber: 'c/t',
+      plugins: [RevealHighlight, RevealNotes]
+    });
+  </script>
+
+</body>
+
 </html>
